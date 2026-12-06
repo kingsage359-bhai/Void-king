@@ -1,1 +1,0 @@
- occupy other galaxies# Void-king
